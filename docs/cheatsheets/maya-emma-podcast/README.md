@@ -12,5 +12,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP06 — How to Start a Conversation: 5 Easy Small Talk Tips | [EP06_how-to-start-a-conversation_study-sheet.pdf](EP06_how-to-start-a-conversation_study-sheet.pdf) |
 | EP11 — Ordering Food in English: What to Say at a Restaurant | [EP11_ordering-food-at-a-restaurant_study-sheet.pdf](EP11_ordering-food-at-a-restaurant_study-sheet.pdf) |
 | EP12 — At the Doctor in English: How to Say What Is Wrong | [EP12_at-the-doctor_study-sheet.pdf](EP12_at-the-doctor_study-sheet.pdf) |
+| EP13 — Shopping for Clothes in English: What to Say in a Store | [EP13_shopping-for-clothes_study-sheet.pdf](EP13_shopping-for-clothes_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
