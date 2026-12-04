@@ -225,3 +225,17 @@ English one-page A4 cheat sheets for the English versions of GR41-GR45.
 | GR45 | `rustdesk/rustdesk` | [GR45_rustdesk_cheatsheet_EN.pdf](GR45_rustdesk_cheatsheet_EN.pdf) |
 
 Growth figures are Trending-reported weekly figures, not independently reconstructed. Every sheet carries a caveat block.
+
+## GR46-GR50 (snapshot 2026-12-04)
+
+One-page A4 cheat sheets for GitHub Radar Shorts GR46-GR50.
+
+| Short | Repo | Cheat sheet |
+| --- | --- | --- |
+| GR46 | `jingyaogong/minimind` | [GR46_minimind_cheatsheet.pdf](GR46_minimind_cheatsheet.pdf) |
+| GR47 | `zhouxiaoka/autoclip` | [GR47_autoclip_cheatsheet.pdf](GR47_autoclip_cheatsheet.pdf) |
+| GR48 | `n8n-io/nod` | [GR48_nod_cheatsheet.pdf](GR48_nod_cheatsheet.pdf) |
+| GR49 | `obsidianmd/obsidian-skills` | [GR49_obsidian-skills_cheatsheet.pdf](GR49_obsidian-skills_cheatsheet.pdf) |
+| GR50 | `rustfs/rustfs` | [GR50_rustfs_cheatsheet.pdf](GR50_rustfs_cheatsheet.pdf) |
+
+Growth figures are Trending-reported (weekly for all five, plus daily for GR46 and GR47), not independently reconstructed. Every sheet carries a caveat block.
