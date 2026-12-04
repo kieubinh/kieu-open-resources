@@ -13,5 +13,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP11 — Ordering Food in English: What to Say at a Restaurant | [EP11_ordering-food-at-a-restaurant_study-sheet.pdf](EP11_ordering-food-at-a-restaurant_study-sheet.pdf) |
 | EP12 — At the Doctor in English: How to Say What Is Wrong | [EP12_at-the-doctor_study-sheet.pdf](EP12_at-the-doctor_study-sheet.pdf) |
 | EP13 — Shopping for Clothes in English: What to Say in a Store | [EP13_shopping-for-clothes_study-sheet.pdf](EP13_shopping-for-clothes_study-sheet.pdf) |
+| EP14 — At a Hotel in English: Check In, Ask for Help, Check Out | [EP14_at-a-hotel_study-sheet.pdf](EP14_at-a-hotel_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
