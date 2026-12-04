@@ -15,5 +15,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP13 — Shopping for Clothes in English: What to Say in a Store | [EP13_shopping-for-clothes_study-sheet.pdf](EP13_shopping-for-clothes_study-sheet.pdf) |
 | EP14 — At a Hotel in English: Check In, Ask for Help, Check Out | [EP14_at-a-hotel_study-sheet.pdf](EP14_at-a-hotel_study-sheet.pdf) |
 | EP15 — Phone Calls in English: What to Say When You Can't See the Person | [EP15_phone-calls_study-sheet.pdf](EP15_phone-calls_study-sheet.pdf) |
+| EP16 — Asking for Directions in English: How Not to Get Lost | [EP16_asking-for-directions_study-sheet.pdf](EP16_asking-for-directions_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
