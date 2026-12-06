@@ -17,5 +17,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP15 — Phone Calls in English: What to Say When You Can't See the Person | [EP15_phone-calls_study-sheet.pdf](EP15_phone-calls_study-sheet.pdf) |
 | EP16 — Asking for Directions in English: How Not to Get Lost | [EP16_asking-for-directions_study-sheet.pdf](EP16_asking-for-directions_study-sheet.pdf) |
 | EP17 — Making Plans in English: How to Invite, Say Yes, and Say No Politely | [EP17_making-plans_study-sheet.pdf](EP17_making-plans_study-sheet.pdf) |
+| EP18 — At the Hairdresser in English: How to Get the Haircut You Want | [EP18_at-the-hairdresser_study-sheet.pdf](EP18_at-the-hairdresser_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
