@@ -19,5 +19,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP17 — Making Plans in English: How to Invite, Say Yes, and Say No Politely | [EP17_making-plans_study-sheet.pdf](EP17_making-plans_study-sheet.pdf) |
 | EP18 — At the Hairdresser in English: How to Get the Haircut You Want | [EP18_at-the-hairdresser_study-sheet.pdf](EP18_at-the-hairdresser_study-sheet.pdf) |
 | EP19 — Taking a Taxi in English: What to Say from Pick-Up to Payment | [EP19_taking-a-taxi_study-sheet.pdf](EP19_taking-a-taxi_study-sheet.pdf) |
+| EP20 — At the Airport in English: What to Say from Check-In to the Gate | [EP20_at-the-airport_study-sheet.pdf](EP20_at-the-airport_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
