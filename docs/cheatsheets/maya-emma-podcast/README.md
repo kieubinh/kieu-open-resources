@@ -21,5 +21,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP19 — Taking a Taxi in English: What to Say from Pick-Up to Payment | [EP19_taking-a-taxi_study-sheet.pdf](EP19_taking-a-taxi_study-sheet.pdf) |
 | EP20 — At the Airport in English: What to Say from Check-In to the Gate | [EP20_at-the-airport_study-sheet.pdf](EP20_at-the-airport_study-sheet.pdf) |
 | EP21 — How to Think in English: Stop Translating in Your Head | [EP21_think-in-english_study-sheet.pdf](EP21_think-in-english_study-sheet.pdf) |
+| EP22 — How to Understand Fast English: 5 Easy Listening Tips | [EP22_understand-fast-english_study-sheet.pdf](EP22_understand-fast-english_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
