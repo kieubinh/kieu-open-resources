@@ -13,7 +13,7 @@ Also writes public/brand/kieu-avatar-nomouth.png (the mouth area replaced by fea
 src/avatar.mouth.json (mouth anchor: coordinates only) so the video can draw a lip-synced mouth over the face.
 For a custom --image pass --mouth cx,cy,width[,tilt_deg] in the 512x512 crop (omit it to skip lip-sync).
 
-Replace the approved stylised avatar with a likeness of Anthony Kieu by passing --image with an image he
+Replace the approved stylised avatar with a likeness of Kieu Binh by passing --image with an image he
 supplied or approved; the face is cropped to a square around the head (use --crop to override).
 """
 from __future__ import annotations
