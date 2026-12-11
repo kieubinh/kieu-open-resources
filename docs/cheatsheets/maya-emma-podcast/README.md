@@ -24,5 +24,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP22 — How to Understand Fast English: 5 Easy Listening Tips | [EP22_understand-fast-english_study-sheet.pdf](EP22_understand-fast-english_study-sheet.pdf) |
 | EP23 — English for Online Meetings: 5 Easy Phrases for Work | [EP23_english-for-online-meetings_study-sheet.pdf](EP23_english-for-online-meetings_study-sheet.pdf) |
 | EP24 — What to Do When You Forget an English Word: 5 Easy Tricks | [EP24_forget-an-english-word_study-sheet.pdf](EP24_forget-an-english-word_study-sheet.pdf) |
+| EP25 — English Small Talk: 5 Easy Ways to Start a Conversation | [EP25_english-small-talk_study-sheet.pdf](EP25_english-small-talk_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
