@@ -27,5 +27,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP25 — English Small Talk: 5 Easy Ways to Start a Conversation | [EP25_english-small-talk_study-sheet.pdf](EP25_english-small-talk_study-sheet.pdf) |
 | EP26 — How to Say No Politely in English: 5 Easy Phrases | [EP26_say-no-politely_study-sheet.pdf](EP26_say-no-politely_study-sheet.pdf) |
 | EP27 — How to Give and Accept Compliments in English: 5 Easy Phrases | [EP27_english-compliments_study-sheet.pdf](EP27_english-compliments_study-sheet.pdf) |
+| EP28 — How to Say Sorry in English: 5 Easy Phrases | [EP28_how-to-say-sorry_study-sheet.pdf](EP28_how-to-say-sorry_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
