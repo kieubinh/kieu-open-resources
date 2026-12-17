@@ -29,5 +29,6 @@ Free study sheets (vocabulary + transcript) for the "Easy English Podcast (A2-B1
 | EP27 — How to Give and Accept Compliments in English: 5 Easy Phrases | [EP27_english-compliments_study-sheet.pdf](EP27_english-compliments_study-sheet.pdf) |
 | EP28 — How to Say Sorry in English: 5 Easy Phrases | [EP28_how-to-say-sorry_study-sheet.pdf](EP28_how-to-say-sorry_study-sheet.pdf) |
 | EP29 — How to Ask for Help in English: 5 Easy Phrases | [EP29_ask-for-help_study-sheet.pdf](EP29_ask-for-help_study-sheet.pdf) |
+| EP34 — How to Complain Politely in English: 5 Easy Phrases | [EP34_complain-politely_study-sheet.pdf](EP34_complain-politely_study-sheet.pdf) |
 
 The voices in the episodes are AI voices. Scripts and drawings are by Kieu Studio.
