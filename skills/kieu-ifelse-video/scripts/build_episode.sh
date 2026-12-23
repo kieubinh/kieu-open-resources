@@ -14,6 +14,7 @@ d = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'f
 c['duration'] = round(d + 3.5, 2); json.dump(c, open(p, 'w'), ensure_ascii=False, indent=1); print('duration', c['duration'])
 X
 $PY $P/story/build_shots.py
+$PY $SK/check_sfx.py $P/story/shots.json
 node render.mjs --project $P --sheet --scale 0.4 2>&1 | tail -1
 node render.mjs --project $P 2>&1 | tail -2
 $PY audio/mix.py --project $P 2>&1 | tail -3

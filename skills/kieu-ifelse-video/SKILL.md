@@ -29,6 +29,7 @@ Each episode changes exactly one thing about the viewer's body or mind, follows 
 - Narration: local VoiceStudio only, Narrator 03 (`27ad8d83`), 1.1x, no fallback engine, no cloud TTS.
 - Faceless: no Kieu speaking avatar on this channel, unlike other Kieu videos.
 - 16:9, 1080p, 24 fps, style `dusk`, about 6 minutes at 1.1x, captions as an SRT rather than burned in.
+- Sound effects: never `pop`, `blip`, `counter`, `ding`, `shimmer` or `fly`. They sound like phone notifications or an insect. A label appearing on screen gets no sound; an effect must match something that happens in the scene. `scripts/check_sfx.py` enforces the list.
 - A review MP4 is never called publish-ready. The audio is not verified until a human has listened.
 
 ## Files
@@ -38,7 +39,7 @@ Each episode changes exactly one thing about the viewer's body or mind, follows 
 - `assets/starter-project/`: EP01 as a working template (cast, shot library, sets, shots, story tools, script, sources).
 - `assets/episode.example.json`: per-episode voice, pause, mute and YouTube settings.
 - `assets/brand/brand.js`: banner, logo and thumbnail shots.
-- `scripts/audit_script.py`, `voice.py`, `join_voice.py`, `make_meta.py`, `patch_kit.py`, `build_episode.sh`.
+- `scripts/audit_script.py`, `voice.py`, `join_voice.py`, `make_meta.py`, `patch_kit.py`, `check_sfx.py`, `build_episode.sh`.
 - `NOTICE.md`: what is original here and what stays out of this repository.
 
 ## How to invoke
