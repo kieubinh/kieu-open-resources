@@ -41,6 +41,14 @@ Lessons from EP01:
 
 `config.json`: keep `captions: false`, burned captions clipped in EP01 and the SRT is better for YouTube. Music moods must exist in the kit; `warm` does not, use `calm`. Split shots longer than about 12 s.
 
+### Sound effects
+Viewers hear short, high, tonal effects as notifications from their own phone. EP100 had 124 effects in 4:36, 63 of them `pop`, `blip` or `shimmer`, mostly on text appearing over a stroke scene, and the channel owner asked for them to go.
+- Never use `pop`, `blip`, `counter`, `ding`, `shimmer` or `fly`.
+- Text, cards and labels appear silently. Use an effect only for something the scene shows: a door, a fall, a car, a hit.
+- A turning point may take one low `impact`, `thud` or `stinger`, a scene change one `whoosh`. Aim for 10 effects a minute or fewer, and fewer still in serious scenes.
+- A phone sound is allowed only when a phone rings on screen.
+- `python SK/scripts/check_sfx.py P/story/shots.json` fails on a banned effect and warns about density. `build_episode.sh` runs it before rendering.
+
 ## 4. Build
 
 ```bash
